@@ -1,0 +1,391 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Our Team - NebulaTech">
+    <main class="team-page">
+        <div class="stars"></div>
+        <section class="team-hero">
+            <h1>Meet the <span class="gradient">Crew</span></h1>
+            <p>A constellation of talented developers, designers, and innovators working together to build exceptional software.</p>
+        </section>
+
+        <section class="team-section">
+            <div class="container">
+                <h2>Leadership</h2>
+                <div class="team-grid leadership">
+                    <div class="team-card">
+                        <div class="avatar">
+                            <span class="avatar-emoji">👨‍🚀</span>
+                        </div>
+                        <h3>Alex Chen</h3>
+                        <span class="role">CEO & Founder</span>
+                        <p>15+ years in software architecture. Former tech lead at major fintech companies. Passionate about building teams that ship.</p>
+                        <div class="social-links">
+                            <a href="#">LinkedIn</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">
+                            <span class="avatar-emoji">👩‍💻</span>
+                        </div>
+                        <h3>Maria Santos</h3>
+                        <span class="role">CTO</span>
+                        <p>Full-stack expert with deep experience in distributed systems. Leads our technical strategy and innovation initiatives.</p>
+                        <div class="social-links">
+                            <a href="#">LinkedIn</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">
+                            <span class="avatar-emoji">🧑‍💼</span>
+                        </div>
+                        <h3>David Park</h3>
+                        <span class="role">Head of Operations</span>
+                        <p>Ensures smooth project delivery and client satisfaction. Expert in agile methodologies and team coordination.</p>
+                        <div class="social-links">
+                            <a href="#">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section alt-bg">
+            <div class="container">
+                <h2>Senior Engineers</h2>
+                <div class="team-grid">
+                    <div class="team-card small">
+                        <div class="avatar">
+                            <span class="avatar-emoji">👩‍🚀</span>
+                        </div>
+                        <h3>Emma Wilson</h3>
+                        <span class="role">Senior Frontend Developer</span>
+                        <p>React & TypeScript specialist. Creates pixel-perfect, accessible interfaces.</p>
+                    </div>
+                    <div class="team-card small">
+                        <div class="avatar">
+                            <span class="avatar-emoji">🧑‍💻</span>
+                        </div>
+                        <h3>James Liu</h3>
+                        <span class="role">Senior Backend Developer</span>
+                        <p>Node.js & Go expert. Builds scalable microservices architecture.</p>
+                    </div>
+                    <div class="team-card small">
+                        <div class="avatar">
+                            <span class="avatar-emoji">👨‍🔬</span>
+                        </div>
+                        <h3>Sophie Miller</h3>
+                        <span class="role">Senior DevOps Engineer</span>
+                        <p>Kubernetes & cloud infrastructure specialist. Ensures 99.9% uptime.</p>
+                    </div>
+                    <div class="team-card small">
+                        <div class="avatar">
+                            <span class="avatar-emoji">👩‍🔬</span>
+                        </div>
+                        <h3>Robert Taylor</h3>
+                        <span class="role">Senior Mobile Developer</span>
+                        <p>React Native & Flutter expert. Delivers cross-platform excellence.</p>
+                    </div>
+                    <div class="team-card small">
+                        <div class="avatar">
+                            <span class="avatar-emoji">🧑‍🚀</span>
+                        </div>
+                        <h3>Lisa Johnson</h3>
+                        <span class="role">Senior Full-Stack Developer</span>
+                        <p>End-to-end development expert. Masters both frontend and backend.</p>
+                    </div>
+                    <div class="team-card small">
+                        <div class="avatar">
+                            <span class="avatar-emoji">👨‍💻</span>
+                        </div>
+                        <h3>Michael Brown</h3>
+                        <span class="role">Senior Data Engineer</span>
+                        <p>Big data & analytics expert. Builds real-time data pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="values-section">
+            <div class="container">
+                <h2>Our Values</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🎯</div>
+                        <h3>Excellence</h3>
+                        <p>We deliver quality code and solutions that exceed expectations.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h3>Collaboration</h3>
+                        <p>Strong partnerships with our clients lead to successful outcomes.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h3>Innovation</h3>
+                        <p>We embrace new technologies and creative problem-solving.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🚀</div>
+                        <h3>Speed</h3>
+                        <p>Agile development means rapid delivery without sacrificing quality.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="join-section">
+            <div class="container">
+                <h2>Join Our Mission</h2>
+                <p>We're always looking for talented developers to join our crew. If you're passionate about building great software, we'd love to hear from you.</p>
+                <a href="/contact" class="btn-primary">View Open Positions</a>
+            </div>
+        </section>
+    </main>
+</Layout>
+
+<style>
+    .team-page {
+        background: #0f0f23;
+        min-height: 100vh;
+        padding-top: 80px;
+    }
+    
+    .stars {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image:
+            radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+            radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+            radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+            radial-gradient(2px 2px at 160px 120px, rgba(255,255,255,0.9), transparent),
+            radial-gradient(1px 1px at 230px 80px, #fff, transparent),
+            radial-gradient(2px 2px at 300px 150px, rgba(255,255,255,0.7), transparent);
+        background-repeat: repeat;
+        background-size: 400px 200px;
+        animation: twinkle 4s ease-in-out infinite;
+        pointer-events: none;
+        z-index: 0;
+    }
+    
+    @keyframes twinkle {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.7; }
+    }
+    
+    .team-hero {
+        text-align: center;
+        padding: 4rem 2rem;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .team-hero h1 {
+        font-size: 3rem;
+        color: #fff;
+        margin-bottom: 1rem;
+    }
+    
+    .gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    
+    .team-hero p {
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+    }
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .team-section {
+        padding: 4rem 0;
+    }
+    
+    .alt-bg {
+        background: rgba(26, 26, 62, 0.3);
+    }
+    
+    .team-section h2 {
+        color: #fff;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+    
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+    
+    .team-grid.leadership {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+    
+    .team-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        padding: 2rem;
+        text-align: center;
+        transition: transform 0.2s, border-color 0.2s;
+    }
+    
+    .team-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(102, 126, 234, 0.5);
+    }
+    
+    .team-card.small {
+        padding: 1.5rem;
+    }
+    
+    .avatar {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+    }
+    
+    .team-card.small .avatar {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .avatar-emoji {
+        font-size: 2.5rem;
+    }
+    
+    .team-card.small .avatar-emoji {
+        font-size: 2rem;
+    }
+    
+    .team-card h3 {
+        color: #fff;
+        margin-bottom: 0.5rem;
+        font-size: 1.25rem;
+    }
+    
+    .team-card .role {
+        color: #667eea;
+        font-size: 0.9rem;
+        font-weight: 500;
+        display: block;
+        margin-bottom: 1rem;
+    }
+    
+    .team-card p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .social-links {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+    
+    .social-links a {
+        color: rgba(255, 255, 255, 0.6);
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: color 0.2s;
+    }
+    
+    .social-links a:hover {
+        color: #667eea;
+    }
+    
+    .values-section {
+        padding: 4rem 0;
+    }
+    
+    .values-section h2 {
+        color: #fff;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+    
+    .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 2rem;
+    }
+    
+    .value-card {
+        text-align: center;
+        padding: 2rem;
+    }
+    
+    .value-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+    
+    .value-card h3 {
+        color: #fff;
+        margin-bottom: 0.5rem;
+    }
+    
+    .value-card p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+    }
+    
+    .join-section {
+        text-align: center;
+        padding: 6rem 2rem;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .join-section h2 {
+        color: #fff;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .join-section p {
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 500px;
+        margin: 0 auto 2rem;
+    }
+    
+    .btn-primary {
+        background: white;
+        color: #667eea;
+        padding: 1rem 2rem;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-block;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    }
+</style>

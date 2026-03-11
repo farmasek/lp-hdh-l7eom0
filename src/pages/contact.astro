@@ -1,0 +1,359 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Contact Us - NebulaTech">
+    <main class="contact-page">
+        <div class="stars"></div>
+        <section class="contact-hero">
+            <h1>Let's <span class="gradient">Launch</span> Together</h1>
+            <p>Have a project in mind? We'd love to hear about it. Reach out and let's start building something amazing.</p>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-wrapper">
+                        <h2>Send Us a Message</h2>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Smith" />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@company.com" />
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company (Optional)</label>
+                                <input type="text" id="company" name="company" placeholder="Your Company" />
+                            </div>
+                            <div class="form-group">
+                                <label for="project">Project Type</label>
+                                <select id="project" name="project">
+                                    <option value="">Select a project type</option>
+                                    <option value="team">Team as a Service</option>
+                                    <option value="consulting">Consulting & Training</option>
+                                    <option value="startup">Startup Partnership</option>
+                                    <option value="custom">Custom Development</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Tell Us About Your Project</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Describe your project, goals, and timeline..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <h3>📍 Headquarters</h3>
+                            <p>NebulaTech Tower<br/>Innovation District<br/>San Francisco, CA 94102</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>📧 Email</h3>
+                            <p>hello@nebulatech.io<br/>careers@nebulatech.io</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>📞 Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>🌐 Follow Us</h3>
+                            <div class="social-links">
+                                <a href="#">GitHub</a>
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Twitter</a>
+                            </div>
+                        </div>
+                        <div class="info-card highlight">
+                            <h3>🚀 Quick Response</h3>
+                            <p>We typically respond within 24 hours. For urgent inquiries, give us a call!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>How do you structure your teams?</h3>
+                        <p>We assemble dedicated teams of 3-8 developers based on your project requirements. Each team includes frontend, backend, and DevOps expertise as needed.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What's your typical engagement model?</h3>
+                        <p>We offer both project-based and team-as-a-service models. Most clients prefer our dedicated team approach for ongoing development needs.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How quickly can you start?</h3>
+                        <p>Depending on team availability, we can typically assemble and onboard a team within 1-2 weeks of agreement.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you work with startups?</h3>
+                        <p>Absolutely! We love working with startups and can help with MVP development, technical strategy, and scaling your engineering team.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</Layout>
+
+<style>
+    .contact-page {
+        background: #0f0f23;
+        min-height: 100vh;
+        padding-top: 80px;
+    }
+    
+    .stars {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image:
+            radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+            radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+            radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+            radial-gradient(2px 2px at 160px 120px, rgba(255,255,255,0.9), transparent),
+            radial-gradient(1px 1px at 230px 80px, #fff, transparent),
+            radial-gradient(2px 2px at 300px 150px, rgba(255,255,255,0.7), transparent);
+        background-repeat: repeat;
+        background-size: 400px 200px;
+        animation: twinkle 4s ease-in-out infinite;
+        pointer-events: none;
+        z-index: 0;
+    }
+    
+    @keyframes twinkle {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.7; }
+    }
+    
+    .contact-hero {
+        text-align: center;
+        padding: 4rem 2rem;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .contact-hero h1 {
+        font-size: 3rem;
+        color: #fff;
+        margin-bottom: 1rem;
+    }
+    
+    .gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    
+    .contact-hero p {
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+    }
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .contact-section {
+        padding: 2rem 0 4rem;
+    }
+    
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 3rem;
+    }
+    
+    .contact-form-wrapper {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        padding: 2rem;
+    }
+    
+    .contact-form-wrapper h2 {
+        color: #fff;
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-group label {
+        display: block;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 0.875rem 1rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 8px;
+        color: #fff;
+        font-size: 1rem;
+        font-family: inherit;
+        transition: border-color 0.2s;
+    }
+    
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+        color: rgba(255, 255, 255, 0.4);
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: #667eea;
+    }
+    
+    .form-group select {
+        cursor: pointer;
+    }
+    
+    .form-group select option {
+        background: #1a1a3e;
+        color: #fff;
+    }
+    
+    .btn-submit {
+        width: 100%;
+        padding: 1rem;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 40px rgba(102, 126, 234, 0.4);
+    }
+    
+    .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .info-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 1.25rem;
+    }
+    
+    .info-card.highlight {
+        background: rgba(102, 126, 234, 0.1);
+        border-color: rgba(102, 126, 234, 0.3);
+    }
+    
+    .info-card h3 {
+        color: #fff;
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .info-card p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .info-card .social-links {
+        display: flex;
+        gap: 1rem;
+    }
+    
+    .info-card .social-links a {
+        color: #667eea;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color 0.2s;
+    }
+    
+    .info-card .social-links a:hover {
+        color: #a5b4fc;
+    }
+    
+    .faq-section {
+        padding: 4rem 0;
+    }
+    
+    .faq-section h2 {
+        color: #fff;
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .faq-item {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 1.5rem;
+    }
+    
+    .faq-item h3 {
+        color: #fff;
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .faq-item p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    @media (max-width: 900px) {
+        .contact-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .contact-hero h1 {
+            font-size: 2.5rem;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .contact-hero h1 {
+            font-size: 2rem;
+        }
+        
+        .faq-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
