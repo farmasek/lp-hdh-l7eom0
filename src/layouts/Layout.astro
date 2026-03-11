@@ -5,7 +5,7 @@ interface Props {
     title?: string;
 }
 
-const { title = "Astro Rocketship" } = Astro.props;
+const { title = "NebulaTech - Software That Soars" } = Astro.props;
 ---
 
 <!doctype html>
@@ -15,18 +15,248 @@ const { title = "Astro Rocketship" } = Astro.props;
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <title>{title}</title>
-        <meta name="description" content="A simple Astro deployment test" />
+        <meta name="description" content="NebulaTech - Elite software development team. We build digital systems, applications, and innovative solutions." />
     </head>
     <body>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="/" class="logo">
+                    <span class="logo-icon">🚀</span>
+                    <span class="logo-text">NebulaTech</span>
+                </a>
+                <div class="nav-links">
+                    <a href="/#services">Services</a>
+                    <a href="/#technologies">Technologies</a>
+                    <a href="/#testimonials">Testimonials</a>
+                    <a href="/team">Team</a>
+                    <a href="/contact" class="nav-cta">Contact Us</a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
         <slot />
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🚀</span>
+                    <span class="logo-text">NebulaTech</span>
+                    <p class="tagline">Software That Soars</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="/#services">Team as a Service</a>
+                        <a href="/#services">Consulting</a>
+                        <a href="/#services">Training</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="/team">Team</a>
+                        <a href="/contact">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="https://github.com" target="_blank">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                        <a href="https://twitter.com" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NebulaTech. All rights reserved.</p>
+            </div>
+        </footer>
     </body>
 </html>
 
 <style>
-    html,
-    body {
-        margin: 0;
-        width: 100%;
-        height: 100%;
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: rgba(15, 15, 35, 0.95);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        text-decoration: none;
+        color: white;
+        font-weight: 700;
+        font-size: 1.25rem;
+    }
+    
+    .logo-icon {
+        font-size: 1.5rem;
+    }
+    
+    .logo-text {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    
+    .nav-links {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+    }
+    
+    .nav-links a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: color 0.2s;
+    }
+    
+    .nav-links a:hover {
+        color: #667eea;
+    }
+    
+    .nav-cta {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        padding: 0.6rem 1.25rem !important;
+        border-radius: 999px;
+        color: white !important;
+    }
+    
+    .nav-cta:hover {
+        opacity: 0.9;
+    }
+    
+    .mobile-menu-btn {
+        display: none;
+        flex-direction: column;
+        gap: 4px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.5rem;
+    }
+    
+    .mobile-menu-btn span {
+        width: 24px;
+        height: 2px;
+        background: white;
+        border-radius: 2px;
+    }
+    
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(15, 15, 35, 0.98);
+            flex-direction: column;
+            padding: 1rem;
+            gap: 1rem;
+        }
+        
+        .nav-links.active {
+            display: flex;
+        }
+        
+        .mobile-menu-btn {
+            display: flex;
+        }
+    }
+    
+    .footer {
+        background: linear-gradient(180deg, #0f0f23 0%, #1a1a3e 100%);
+        padding: 4rem 2rem 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 4rem;
+    }
+    
+    .footer-brand .logo-icon {
+        font-size: 2rem;
+    }
+    
+    .footer-brand .logo-text {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+    
+    .footer-brand .tagline {
+        color: rgba(255, 255, 255, 0.6);
+        margin-top: 0.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+    
+    .footer-col h4 {
+        color: white;
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+    
+    .footer-col a {
+        display: block;
+        color: rgba(255, 255, 255, 0.6);
+        text-decoration: none;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+        transition: color 0.2s;
+    }
+    
+    .footer-col a:hover {
+        color: #667eea;
+    }
+    
+    .footer-bottom {
+        max-width: 1200px;
+        margin: 3rem auto 0;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: center;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.85rem;
+    }
+    
+    @media (max-width: 768px) {
+        .footer-content {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .footer-links {
+            grid-template-columns: repeat(2, 1fr);
+        }
     }
 </style>
